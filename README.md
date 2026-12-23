@@ -44,10 +44,8 @@ Danh sách nhãn thực tế được lấy trực tiếp từ cột `language` 
 │   └── sample_data.csv                 # Dữ liệu huấn luyện gồm text và language
 ├── models/
 │   └── language_detection_model.joblib # Pipeline mô hình đã huấn luyện
-└── venv/                               # Môi trường ảo hiện có trong repository
+└── requirements.txt                    # Phiên bản thư viện
 ```
-
-> Khuyến nghị không commit môi trường ảo `venv/` vào repository trong các phiên bản phát triển tiếp theo. Có thể thêm thư mục này vào `.gitignore`.
 
 ## Luồng hoạt động của hệ thống
 
@@ -115,10 +113,10 @@ Ngôn ngữ dự đoán + xác suất từng lớp
 
 ### Yêu cầu
 
-- Python 3.9 trở lên.
+- Python 3.9 – 3.11.
 - Pip.
 
-Tạo môi trường ảo mới thay vì sử dụng trực tiếp thư mục `venv` đã được lưu trong repository:
+Tạo môi trường ảo:
 
 ```bash
 python -m venv .venv
@@ -147,7 +145,7 @@ source .venv/bin/activate
 Cài các thư viện cần thiết:
 
 ```bash
-pip install streamlit pandas scikit-learn joblib numpy
+pip install -r requirements.txt
 ```
 
 ## Cách sử dụng
